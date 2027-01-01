@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=SpellForce FBX Tool
+Comment=Convert SpellForce 1 meshes and animations to and from FBX
+Exec=spellforce-fbx-tool
+Icon=spellforce-fbx-tool
+Categories=Graphics;3DGraphics;Game;
+Terminal=false
+StartupNotify=true

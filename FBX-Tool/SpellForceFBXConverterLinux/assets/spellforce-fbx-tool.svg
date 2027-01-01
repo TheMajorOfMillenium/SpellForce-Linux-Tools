@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102c3b"/>
+      <stop offset="1" stop-color="#07586a"/>
+    </linearGradient>
+    <linearGradient id="mesh" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8de8eb"/>
+      <stop offset="1" stop-color="#28a4c4"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="48" fill="url(#bg)"/>
+  <path d="M128 42 204 84v88l-76 42-76-42V84z" fill="none" stroke="url(#mesh)" stroke-width="8" stroke-linejoin="round"/>
+  <path d="m52 84 76 43 76-43M128 127v87M90 63v86l76 43M166 63v86l-76 43" fill="none" stroke="#b6f2ef" stroke-width="6" stroke-linejoin="round" opacity=".9"/>
+  <circle cx="128" cy="127" r="11" fill="#ffd37b"/>
+  <circle cx="52" cy="84" r="8" fill="#ffd37b"/>
+  <circle cx="204" cy="84" r="8" fill="#ffd37b"/>
+  <circle cx="52" cy="172" r="8" fill="#ffd37b"/>
+  <circle cx="204" cy="172" r="8" fill="#ffd37b"/>
+  <circle cx="128" cy="214" r="8" fill="#ffd37b"/>
+</svg>

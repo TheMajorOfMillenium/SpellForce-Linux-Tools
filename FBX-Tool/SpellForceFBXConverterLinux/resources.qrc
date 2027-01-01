@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="/icons">
+    <file alias="spellforce-fbx-tool.svg">assets/spellforce-fbx-tool.svg</file>
+  </qresource>
+</RCC>
