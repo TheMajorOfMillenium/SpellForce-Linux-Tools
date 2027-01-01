@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=SpellForce 1 Mod Launcher
+Comment=Select and launch SpellForce Platinum Edition mods
+Exec=spellforce-mod-launcher-linux
+Icon=spellforce-mod-launcher
+Terminal=false
+Type=Application
+Categories=Game;
+StartupWMClass=SpellForceModLauncherLinux
