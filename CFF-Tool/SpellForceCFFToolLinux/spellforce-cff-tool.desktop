@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=SpellForce CFF Tool
+Comment=Edit SpellForce 1 database chunks
+Exec=spellforce-cff-tool %f
+Icon=spellforce-cff-tool
+Terminal=false
+Categories=Game;
+MimeType=application/x-spellforce-cff;

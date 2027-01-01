@@ -1,0 +1,506 @@
+<!-- Generated for SpellForce CFF Tool. Attribute values are checked by the tool. -->
+<!ELEMENT XMLChunk (Spells|SpellLines|SpellLineEffects|Creos|CreoAbilities|CreoSpells|Items|ItemStats|ItemChangeLists|ItemWarStats|ItemConditions|ItemSpells|ItemGfx2Ds|ItemSpellReferences|Strings|RaceValues|FactionsAggros|Units|UnitEquipment|UnitSpells|UnitMaterials|UnitLoots|UnitDependencies|BuildingBases|BuildingBuildUpPiles|AbilityStringIds|AbilityConditions|Merchants|MerchantItems|MerchantModifiers|Goods|XPTable|Objects|ObjectLoots|NPCs|Platforms|Portals|Effects|Localisations|ExtToolTips|Quests|WeaponTypes|WeaponMaterials|TextureParams|Heads|Upgrades|ItemSets|BuildingOutlines|ObjectOutlines)>
+<!ATTLIST XMLChunk
+  Type CDATA #REQUIRED
+  SubType CDATA #REQUIRED
+  Flags CDATA #REQUIRED
+  Version CDATA #REQUIRED
+>
+<!ELEMENT Spells (Spell*)>
+<!ELEMENT Spell (RequiredAbilities,SpellData)>
+<!ATTLIST Spell
+  ID CDATA #IMPLIED
+  SpellLine CDATA #IMPLIED
+  ManaUsage CDATA #IMPLIED
+  CastTime CDATA #IMPLIED
+  RecastTime CDATA #IMPLIED
+  RangeMin CDATA #IMPLIED
+  RangeMax CDATA #IMPLIED
+  Faction CDATA #IMPLIED
+  TargetType CDATA #IMPLIED
+  EffectPower CDATA #IMPLIED
+  EffectRange CDATA #IMPLIED
+>
+<!ELEMENT RequiredAbilities (Ability*)>
+<!ELEMENT Ability EMPTY>
+<!ATTLIST Ability
+  ID CDATA #IMPLIED
+  Specialisation CDATA #IMPLIED
+  Level CDATA #IMPLIED
+>
+<!ELEMENT SpellData (Data*)>
+<!ELEMENT Data EMPTY>
+<!ATTLIST Data
+  iValue CDATA #IMPLIED
+>
+<!ELEMENT SpellLines (SpellLine*)>
+<!ELEMENT SpellLine EMPTY>
+<!ATTLIST SpellLine
+  ID CDATA #IMPLIED
+  StringID CDATA #IMPLIED
+  Flags CDATA #IMPLIED
+  MagicBase CDATA #IMPLIED
+  MinLevel CDATA #IMPLIED
+  MaxLevel CDATA #IMPLIED
+  Availability CDATA #IMPLIED
+  MeshName CDATA #IMPLIED
+  UIExtTTId CDATA #IMPLIED
+>
+<!ELEMENT SpellLineEffects (SpellLineEffect*)>
+<!ELEMENT SpellLineEffect EMPTY>
+<!ATTLIST SpellLineEffect
+  SpellLine CDATA #IMPLIED
+  Type CDATA #IMPLIED
+  Count CDATA #IMPLIED
+  Effect CDATA #IMPLIED
+>
+<!ELEMENT Creos (Creo*)>
+<!ELEMENT Creo EMPTY>
+<!ATTLIST Creo
+  CreoID CDATA #IMPLIED
+  Level CDATA #IMPLIED
+  Race CDATA #IMPLIED
+  Agility CDATA #IMPLIED
+  Charisma CDATA #IMPLIED
+  Dexterity CDATA #IMPLIED
+  Intelligence CDATA #IMPLIED
+  Stamina CDATA #IMPLIED
+  Strength CDATA #IMPLIED
+  Wisdom CDATA #IMPLIED
+  RandomInit CDATA #IMPLIED
+  ResistFire CDATA #IMPLIED
+  ResistIce CDATA #IMPLIED
+  ResistBlackMagic CDATA #IMPLIED
+  ResistMindMagic CDATA #IMPLIED
+  WalkSpeed CDATA #IMPLIED
+  FightSpeed CDATA #IMPLIED
+  CastSpeed CDATA #IMPLIED
+  Scaling CDATA #IMPLIED
+  ManaUsage CDATA #IMPLIED
+  CastTime CDATA #IMPLIED
+  Flags CDATA #IMPLIED
+  Head CDATA #IMPLIED
+  EquipMode CDATA #IMPLIED
+>
+<!ELEMENT CreoAbilities (CreoAbility*)>
+<!ELEMENT CreoAbility (Ability)>
+<!ATTLIST CreoAbility
+  CreoID CDATA #IMPLIED
+>
+<!ELEMENT CreoSpells (CreoSpell*)>
+<!ELEMENT CreoSpell EMPTY>
+<!ATTLIST CreoSpell
+  CreoID CDATA #IMPLIED
+  Count CDATA #IMPLIED
+  SpellID CDATA #IMPLIED
+>
+<!ELEMENT Items (Item*)>
+<!ELEMENT Item (ItemCategory)>
+<!ATTLIST Item
+  ItemID CDATA #IMPLIED
+  StringID CDATA #IMPLIED
+  CreoID CDATA #IMPLIED
+  UnitID CDATA #IMPLIED
+  BuildingID CDATA #IMPLIED
+  Flags CDATA #IMPLIED
+  MerchantPurchasePrice CDATA #IMPLIED
+  MerchantSalesPrice CDATA #IMPLIED
+  SetID CDATA #IMPLIED
+>
+<!ELEMENT ItemCategory EMPTY>
+<!ATTLIST ItemCategory
+  Category CDATA #IMPLIED
+  SubCategory CDATA #IMPLIED
+>
+<!ELEMENT ItemStats (ItemStat*)>
+<!ELEMENT ItemStat EMPTY>
+<!ATTLIST ItemStat
+  ItemID CDATA #IMPLIED
+  Strength CDATA #IMPLIED
+  Stamina CDATA #IMPLIED
+  Agility CDATA #IMPLIED
+  Dexterity CDATA #IMPLIED
+  Life CDATA #IMPLIED
+  Charisma CDATA #IMPLIED
+  Intelligence CDATA #IMPLIED
+  Wisdom CDATA #IMPLIED
+  Mana CDATA #IMPLIED
+  AC CDATA #IMPLIED
+  ResistFire CDATA #IMPLIED
+  ResistIce CDATA #IMPLIED
+  ResistBlackMagic CDATA #IMPLIED
+  ResistMindMagic CDATA #IMPLIED
+  WalkSpeed CDATA #IMPLIED
+  FightSpeed CDATA #IMPLIED
+  CastSpeed CDATA #IMPLIED
+>
+<!ELEMENT ItemChangeLists (ItemChangeList*)>
+<!ELEMENT ItemChangeList EMPTY>
+<!ATTLIST ItemChangeList
+  ItemID CDATA #IMPLIED
+  NewItemID CDATA #IMPLIED
+>
+<!ELEMENT ItemWarStats (ItemWarStat*)>
+<!ELEMENT ItemWarStat EMPTY>
+<!ATTLIST ItemWarStat
+  ItemID CDATA #IMPLIED
+  DamageMin CDATA #IMPLIED
+  DamageMax CDATA #IMPLIED
+  RangeMin CDATA #IMPLIED
+  RangeMax CDATA #IMPLIED
+  Speed CDATA #IMPLIED
+  WeaponType CDATA #IMPLIED
+  WeaponMaterial CDATA #IMPLIED
+>
+<!ELEMENT ItemConditions (ItemCondition*)>
+<!ELEMENT ItemCondition (Ability?)>
+<!ATTLIST ItemCondition
+  ItemID CDATA #IMPLIED
+  Count CDATA #IMPLIED
+>
+<!ELEMENT ItemSpells (ItemSpell*)>
+<!ELEMENT ItemSpell EMPTY>
+<!ATTLIST ItemSpell
+  ItemID CDATA #IMPLIED
+  Count CDATA #IMPLIED
+  SpellID CDATA #IMPLIED
+>
+<!ELEMENT ItemGfx2Ds (ItemGfx2D*)>
+<!ELEMENT ItemGfx2D EMPTY>
+<!ATTLIST ItemGfx2D
+  ItemID CDATA #IMPLIED
+  Count CDATA #IMPLIED
+  MeshName CDATA #IMPLIED
+  DisplayMode CDATA #IMPLIED
+  UseAlphaMesh CDATA #IMPLIED
+>
+<!ELEMENT ItemSpellReferences (ItemSpellReference*)>
+<!ELEMENT ItemSpellReference EMPTY>
+<!ATTLIST ItemSpellReference
+  ItemID CDATA #IMPLIED
+  SpellID CDATA #IMPLIED
+>
+<!ELEMENT Strings (String*)>
+<!ELEMENT String EMPTY>
+<!ATTLIST String
+  ID CDATA #IMPLIED
+  Language CDATA #IMPLIED
+  Dialog CDATA #IMPLIED
+  Tag CDATA #IMPLIED
+  String CDATA #IMPLIED
+>
+<!ELEMENT RaceValues (RaceValue*)>
+<!ELEMENT RaceValue EMPTY>
+<!ATTLIST RaceValue
+  CreoID CDATA #IMPLIED
+  DayVisRange CDATA #IMPLIED
+  NightVisRange CDATA #IMPLIED
+  HearRange CDATA #IMPLIED
+  AggressionRange CDATA #IMPLIED
+  Morale CDATA #IMPLIED
+  AggressionAdaptation CDATA #IMPLIED
+  StringID CDATA #IMPLIED
+  Flags CDATA #IMPLIED
+  Faction CDATA #IMPLIED
+  SensitivityVSBlunt CDATA #IMPLIED
+  SensitivityVSSlash CDATA #IMPLIED
+  AIFlags CDATA #IMPLIED
+  GroupSizeMin CDATA #IMPLIED
+  GroupSizeMax CDATA #IMPLIED
+  GroupChance CDATA #IMPLIED
+  GroupFormationType CDATA #IMPLIED
+  Flee CDATA #IMPLIED
+  RetreatOnDamage CDATA #IMPLIED
+  RetreatFollow CDATA #IMPLIED
+  FightSpeed CDATA #IMPLIED
+>
+<!ELEMENT FactionsAggros (FactionsAggro*)>
+<!ELEMENT FactionsAggro EMPTY>
+<!ATTLIST FactionsAggro
+  FactionSource CDATA #IMPLIED
+  FactionTarget CDATA #IMPLIED
+  AggressionValue CDATA #IMPLIED
+>
+<!ELEMENT Units (Unit*)>
+<!ELEMENT Unit EMPTY>
+<!ATTLIST Unit
+  UnitID CDATA #IMPLIED
+  StringID CDATA #IMPLIED
+  CreoID CDATA #IMPLIED
+  XP CDATA #IMPLIED
+  XPThreshold CDATA #IMPLIED
+  CoinDropAverage CDATA #IMPLIED
+  CoinDropRandom CDATA #IMPLIED
+  Type CDATA #IMPLIED
+  MeatAmount CDATA #IMPLIED
+  ACBase CDATA #IMPLIED
+  Description CDATA #IMPLIED
+  Flags CDATA #IMPLIED
+>
+<!ELEMENT UnitEquipment (UnitEquipmentSlot*)>
+<!ELEMENT UnitEquipmentSlot EMPTY>
+<!ATTLIST UnitEquipmentSlot
+  UnitID CDATA #IMPLIED
+  SlotType CDATA #IMPLIED
+  ItemID CDATA #IMPLIED
+>
+<!ELEMENT UnitSpells (UnitSpell*)>
+<!ELEMENT UnitSpell EMPTY>
+<!ATTLIST UnitSpell
+  UnitID CDATA #IMPLIED
+  Count CDATA #IMPLIED
+  SpellID CDATA #IMPLIED
+>
+<!ELEMENT UnitMaterials (UnitMaterial*)>
+<!ELEMENT UnitMaterial EMPTY>
+<!ATTLIST UnitMaterial
+  UnitID CDATA #IMPLIED
+  Good CDATA #IMPLIED
+  Count CDATA #IMPLIED
+>
+<!ELEMENT UnitLoots (UnitLoot*)>
+<!ELEMENT UnitLoot EMPTY>
+<!ATTLIST UnitLoot
+  UnitID CDATA #IMPLIED
+  Count CDATA #IMPLIED
+  ItemID1 CDATA #IMPLIED
+  Chance1 CDATA #IMPLIED
+  ItemID2 CDATA #IMPLIED
+  Chance2 CDATA #IMPLIED
+  ItemID3 CDATA #IMPLIED
+>
+<!ELEMENT UnitDependencies (UnitDependency*)>
+<!ELEMENT UnitDependency EMPTY>
+<!ATTLIST UnitDependency
+  UnitID CDATA #IMPLIED
+  Count CDATA #IMPLIED
+  BuildingID CDATA #IMPLIED
+>
+<!ELEMENT BuildingBases (BuildingBase*)>
+<!ELEMENT BuildingBase EMPTY>
+<!ATTLIST BuildingBase
+  BuildingID CDATA #IMPLIED
+  RaceID CDATA #IMPLIED
+  WorkerPlaces CDATA #IMPLIED
+  MaxWorkers CDATA #IMPLIED
+  LifePoints CDATA #IMPLIED
+  StringID CDATA #IMPLIED
+  CenterOfRotationX CDATA #IMPLIED
+  CenterOfRotationY CDATA #IMPLIED
+  OutlineCount CDATA #IMPLIED
+  SpecialWalkJobDuration CDATA #IMPLIED
+  DependentBuildingID CDATA #IMPLIED
+  AngleOffset CDATA #IMPLIED
+  UIExtTTId CDATA #IMPLIED
+  Flags CDATA #IMPLIED
+>
+<!ELEMENT BuildingBuildUpPiles (BuildingBuildUpPile*)>
+<!ELEMENT BuildingBuildUpPile EMPTY>
+<!ATTLIST BuildingBuildUpPile
+  BuildingID CDATA #IMPLIED
+  GoodID CDATA #IMPLIED
+  Amount CDATA #IMPLIED
+>
+<!ELEMENT AbilityStringIds (AbilityStringId*)>
+<!ELEMENT AbilityStringId EMPTY>
+<!ATTLIST AbilityStringId
+  Ability CDATA #IMPLIED
+  Specialisation CDATA #IMPLIED
+  StringID CDATA #IMPLIED
+>
+<!ELEMENT AbilityConditions (AbilityCondition*)>
+<!ELEMENT AbilityCondition EMPTY>
+<!ATTLIST AbilityCondition
+  Ability CDATA #IMPLIED
+  Level CDATA #IMPLIED
+  Strength CDATA #IMPLIED
+  Stamina CDATA #IMPLIED
+  Agility CDATA #IMPLIED
+  Dexterity CDATA #IMPLIED
+  Charisma CDATA #IMPLIED
+  Intelligence CDATA #IMPLIED
+  Wisdom CDATA #IMPLIED
+>
+<!ELEMENT Merchants (Merchant*)>
+<!ELEMENT Merchant EMPTY>
+<!ATTLIST Merchant
+  MerchantID CDATA #IMPLIED
+  UnitID CDATA #IMPLIED
+>
+<!ELEMENT MerchantItems (MerchantItem*)>
+<!ELEMENT MerchantItem EMPTY>
+<!ATTLIST MerchantItem
+  MerchantID CDATA #IMPLIED
+  ItemID CDATA #IMPLIED
+  Count CDATA #IMPLIED
+>
+<!ELEMENT MerchantModifiers (MerchantModifier*)>
+<!ELEMENT MerchantModifier EMPTY>
+<!ATTLIST MerchantModifier
+  MerchantID CDATA #IMPLIED
+  ItemCategory CDATA #IMPLIED
+  PriceModifier CDATA #IMPLIED
+>
+<!ELEMENT Goods (Good*)>
+<!ELEMENT Good EMPTY>
+<!ATTLIST Good
+  ID CDATA #IMPLIED
+  StringID CDATA #IMPLIED
+>
+<!ELEMENT XPTable (XP*)>
+<!ELEMENT XP EMPTY>
+<!ATTLIST XP
+  Level CDATA #IMPLIED
+  HealthFactor CDATA #IMPLIED
+  ManaFactor CDATA #IMPLIED
+  XP CDATA #IMPLIED
+  BaseStatMax CDATA #IMPLIED
+  AbilityMax CDATA #IMPLIED
+  WeaponFactor CDATA #IMPLIED
+  ArmorFactor CDATA #IMPLIED
+>
+<!ELEMENT Objects (Object*)>
+<!ELEMENT Object EMPTY>
+<!ATTLIST Object
+  ObjectID CDATA #IMPLIED
+  StringID CDATA #IMPLIED
+  Flags CDATA #IMPLIED
+  FlattenMode CDATA #IMPLIED
+  OutlineCount CDATA #IMPLIED
+  Group CDATA #IMPLIED
+  ResourceAmount CDATA #IMPLIED
+  Height CDATA #IMPLIED
+  Width CDATA #IMPLIED
+>
+<!ELEMENT ObjectLoots (ObjectLoot*)>
+<!ELEMENT ObjectLoot EMPTY>
+<!ATTLIST ObjectLoot
+  ObjectID CDATA #IMPLIED
+  Count CDATA #IMPLIED
+  ItemID1 CDATA #IMPLIED
+  Chance1 CDATA #IMPLIED
+  ItemID2 CDATA #IMPLIED
+  Chance2 CDATA #IMPLIED
+  ItemID3 CDATA #IMPLIED
+>
+<!ELEMENT NPCs (NPC*)>
+<!ELEMENT NPC EMPTY>
+<!ATTLIST NPC
+  ID CDATA #IMPLIED
+  StringID CDATA #IMPLIED
+>
+<!ELEMENT Platforms (Platform*)>
+<!ELEMENT Platform EMPTY>
+<!ATTLIST Platform
+  PlatformID CDATA #IMPLIED
+  Type CDATA #IMPLIED
+  Filename CDATA #IMPLIED
+  StringID CDATA #IMPLIED
+>
+<!ELEMENT Portals (Portal*)>
+<!ELEMENT Portal EMPTY>
+<!ATTLIST Portal
+  PortalID CDATA #IMPLIED
+  PlatformID CDATA #IMPLIED
+  TargetX CDATA #IMPLIED
+  TargetY CDATA #IMPLIED
+  Flags CDATA #IMPLIED
+  StringID CDATA #IMPLIED
+>
+<!ELEMENT Effects (Effect*)>
+<!ELEMENT Effect EMPTY>
+<!ATTLIST Effect
+  Effect CDATA #IMPLIED
+  Flags CDATA #IMPLIED
+>
+<!ELEMENT Localisations (Localisation*)>
+<!ELEMENT Localisation EMPTY>
+<!ATTLIST Localisation
+  ID CDATA #IMPLIED
+  StringID CDATA #IMPLIED
+>
+<!ELEMENT ExtToolTips (ExtToolTip*)>
+<!ELEMENT ExtToolTip EMPTY>
+<!ATTLIST ExtToolTip
+  ID CDATA #IMPLIED
+  HeaderStringId CDATA #IMPLIED
+  TextStringId CDATA #IMPLIED
+>
+<!ELEMENT Quests (Quest*)>
+<!ELEMENT Quest EMPTY>
+<!ATTLIST Quest
+  QuestID CDATA #IMPLIED
+  ParentQuestID CDATA #IMPLIED
+  bMainQuestFlag CDATA #IMPLIED
+  TitleStringID CDATA #IMPLIED
+  DetailStringID CDATA #IMPLIED
+  SortOrder CDATA #IMPLIED
+>
+<!ELEMENT WeaponTypes (WeaponType*)>
+<!ELEMENT WeaponType EMPTY>
+<!ATTLIST WeaponType
+  ID CDATA #IMPLIED
+  StringID CDATA #IMPLIED
+  Sharpness CDATA #IMPLIED
+>
+<!ELEMENT WeaponMaterials (WeaponMaterial*)>
+<!ELEMENT WeaponMaterial EMPTY>
+<!ATTLIST WeaponMaterial
+  ID CDATA #IMPLIED
+  StringID CDATA #IMPLIED
+>
+<!ELEMENT TextureParams (TextureParam*)>
+<!ELEMENT TextureParam EMPTY>
+<!ATTLIST TextureParam
+  ID CDATA #IMPLIED
+  BlockValue CDATA #IMPLIED
+  CultivationFlags CDATA #IMPLIED
+>
+<!ELEMENT Heads (Head*)>
+<!ELEMENT Head EMPTY>
+<!ATTLIST Head
+  ID CDATA #IMPLIED
+>
+<!ELEMENT Upgrades (Upgrade*)>
+<!ELEMENT Upgrade EMPTY>
+<!ATTLIST Upgrade
+  UpgradeID CDATA #IMPLIED
+  BuildingID CDATA #IMPLIED
+  StringID CDATA #IMPLIED
+  UIExtTTId CDATA #IMPLIED
+  ResWood CDATA #IMPLIED
+  ResStone CDATA #IMPLIED
+  ResIron CDATA #IMPLIED
+  ResLenya CDATA #IMPLIED
+  ResAria CDATA #IMPLIED
+  ResMithril CDATA #IMPLIED
+  ResFood CDATA #IMPLIED
+  MeshName CDATA #IMPLIED
+  ProductionTime CDATA #IMPLIED
+>
+<!ELEMENT ItemSets (ItemSet*)>
+<!ELEMENT ItemSet EMPTY>
+<!ATTLIST ItemSet
+  SetID CDATA #IMPLIED
+  StringID CDATA #IMPLIED
+  Effect CDATA #IMPLIED
+>
+<!ELEMENT BuildingOutlines (BuildingOutline*)>
+<!ELEMENT BuildingOutline (Coords2D*)>
+<!ATTLIST BuildingOutline
+  BuildingID CDATA #IMPLIED
+  OutlineID CDATA #IMPLIED
+  bCastShadow CDATA #IMPLIED
+>
+<!ELEMENT Coords2D EMPTY>
+<!ATTLIST Coords2D
+  X CDATA #IMPLIED
+  Y CDATA #IMPLIED
+>
+<!ELEMENT ObjectOutlines (ObjectOutline*)>
+<!ELEMENT ObjectOutline (Coords2D*)>
+<!ATTLIST ObjectOutline
+  ObjectID CDATA #IMPLIED
+  OutlineID CDATA #IMPLIED
+  bCastShadow CDATA #IMPLIED
+>

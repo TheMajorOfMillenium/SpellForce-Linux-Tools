@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/">
+    <file>assets/schemas.json</file>
+    <file>assets/SFCFF.dtd</file>
+    <file>assets/icon.svg</file>
+    <file>assets/spellforce-cff-tool.png</file>
+  </qresource>
+</RCC>

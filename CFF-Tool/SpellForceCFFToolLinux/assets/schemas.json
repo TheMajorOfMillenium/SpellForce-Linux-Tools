@@ -1,0 +1,2634 @@
+{
+  "2002": {
+    "group": "Spells",
+    "rowTag": "Spell",
+    "size": 76,
+    "version": 3,
+    "fields": [
+      {
+        "path": [],
+        "key": "ID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "SpellLine",
+        "offset": 2,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [
+          0,
+          0
+        ],
+        "key": "ID",
+        "offset": 4,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [
+          0,
+          0
+        ],
+        "key": "Specialisation",
+        "offset": 5,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [
+          0,
+          0
+        ],
+        "key": "Level",
+        "offset": 6,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ManaUsage",
+        "offset": 16,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "CastTime",
+        "offset": 18,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "RecastTime",
+        "offset": 22,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "RangeMin",
+        "offset": 26,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "RangeMax",
+        "offset": 28,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Faction",
+        "offset": 30,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "TargetType",
+        "offset": 31,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [
+          1,
+          0
+        ],
+        "key": "iValue",
+        "offset": 32,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [
+          1,
+          1
+        ],
+        "key": "iValue",
+        "offset": 36,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [
+          1,
+          2
+        ],
+        "key": "iValue",
+        "offset": 40,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [
+          1,
+          3
+        ],
+        "key": "iValue",
+        "offset": 44,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [
+          1,
+          4
+        ],
+        "key": "iValue",
+        "offset": 48,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [
+          1,
+          5
+        ],
+        "key": "iValue",
+        "offset": 52,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [
+          1,
+          6
+        ],
+        "key": "iValue",
+        "offset": 56,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [
+          1,
+          7
+        ],
+        "key": "iValue",
+        "offset": 60,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [
+          1,
+          8
+        ],
+        "key": "iValue",
+        "offset": 64,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [
+          1,
+          9
+        ],
+        "key": "iValue",
+        "offset": 68,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "EffectPower",
+        "offset": 72,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "EffectRange",
+        "offset": 74,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "Spells",
+    "groupKey": 0
+  },
+  "2054": {
+    "group": "SpellLines",
+    "rowTag": "SpellLine",
+    "size": 75,
+    "version": 5,
+    "fields": [
+      {
+        "path": [],
+        "key": "ID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "StringID",
+        "offset": 2,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Flags",
+        "offset": 4,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "MagicBase",
+        "offset": 5,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "MinLevel",
+        "offset": 6,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "MaxLevel",
+        "offset": 7,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Availability",
+        "offset": 8,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "MeshName",
+        "offset": 9,
+        "width": 64,
+        "kind": "string"
+      },
+      {
+        "path": [],
+        "key": "UIExtTTId",
+        "offset": 73,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "SpellLines",
+    "groupKey": 0
+  },
+  "2056": {
+    "group": "SpellLineEffects",
+    "rowTag": "SpellLineEffect",
+    "size": 6,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "SpellLine",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Type",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Count",
+        "offset": 3,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Effect",
+        "offset": 4,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "SpellLineEffects",
+    "groupKey": 0
+  },
+  "2005": {
+    "group": "Creos",
+    "rowTag": "Creo",
+    "size": 47,
+    "version": 9,
+    "fields": [
+      {
+        "path": [],
+        "key": "CreoID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Level",
+        "offset": 2,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Race",
+        "offset": 4,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Agility",
+        "offset": 5,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Charisma",
+        "offset": 7,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Dexterity",
+        "offset": 9,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Intelligence",
+        "offset": 11,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Stamina",
+        "offset": 13,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Strength",
+        "offset": 15,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Wisdom",
+        "offset": 17,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "RandomInit",
+        "offset": 19,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ResistFire",
+        "offset": 21,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ResistIce",
+        "offset": 23,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ResistBlackMagic",
+        "offset": 25,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ResistMindMagic",
+        "offset": 27,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "WalkSpeed",
+        "offset": 29,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "FightSpeed",
+        "offset": 31,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "CastSpeed",
+        "offset": 33,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Scaling",
+        "offset": 35,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ManaUsage",
+        "offset": 37,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "CastTime",
+        "offset": 39,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Flags",
+        "offset": 43,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Head",
+        "offset": 44,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "EquipMode",
+        "offset": 46,
+        "width": 1,
+        "kind": "number"
+      }
+    ],
+    "name": "Creos",
+    "groupKey": 0
+  },
+  "2006": {
+    "group": "CreoAbilities",
+    "rowTag": "CreoAbility",
+    "size": 5,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "CreoID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [
+          0
+        ],
+        "key": "ID",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [
+          0
+        ],
+        "key": "Specialisation",
+        "offset": 3,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [
+          0
+        ],
+        "key": "Level",
+        "offset": 4,
+        "width": 1,
+        "kind": "number"
+      }
+    ],
+    "name": "CreoAbilities",
+    "groupKey": 2,
+    "childTag": "Ability"
+  },
+  "2067": {
+    "group": "CreoSpells",
+    "rowTag": "CreoSpell",
+    "size": 5,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "CreoID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Count",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "SpellID",
+        "offset": 3,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "CreoSpells",
+    "groupKey": 2
+  },
+  "2003": {
+    "group": "Items",
+    "rowTag": "Item",
+    "size": 22,
+    "version": 4,
+    "fields": [
+      {
+        "path": [],
+        "key": "ItemID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [
+          0
+        ],
+        "key": "Category",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [
+          0
+        ],
+        "key": "SubCategory",
+        "offset": 3,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "StringID",
+        "offset": 4,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "CreoID",
+        "offset": 6,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "UnitID",
+        "offset": 8,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "BuildingID",
+        "offset": 10,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Flags",
+        "offset": 12,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "MerchantPurchasePrice",
+        "offset": 13,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "MerchantSalesPrice",
+        "offset": 17,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "SetID",
+        "offset": 21,
+        "width": 1,
+        "kind": "number"
+      }
+    ],
+    "name": "Items",
+    "groupKey": 0,
+    "childTag": "ItemCategory"
+  },
+  "2004": {
+    "group": "ItemStats",
+    "rowTag": "ItemStat",
+    "size": 36,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "ItemID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Strength",
+        "offset": 2,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "Stamina",
+        "offset": 4,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "Agility",
+        "offset": 6,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "Dexterity",
+        "offset": 8,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "Life",
+        "offset": 10,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "Charisma",
+        "offset": 12,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "Intelligence",
+        "offset": 14,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "Wisdom",
+        "offset": 16,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "Mana",
+        "offset": 18,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "AC",
+        "offset": 20,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "ResistFire",
+        "offset": 22,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "ResistIce",
+        "offset": 24,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "ResistBlackMagic",
+        "offset": 26,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "ResistMindMagic",
+        "offset": 28,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "WalkSpeed",
+        "offset": 30,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "FightSpeed",
+        "offset": 32,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "CastSpeed",
+        "offset": 34,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      }
+    ],
+    "name": "ItemStats",
+    "groupKey": 0
+  },
+  "2013": {
+    "group": "ItemChangeLists",
+    "rowTag": "ItemChangeList",
+    "size": 4,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "ItemID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "NewItemID",
+        "offset": 2,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "ItemChangeList",
+    "groupKey": 0
+  },
+  "2015": {
+    "group": "ItemWarStats",
+    "rowTag": "ItemWarStat",
+    "size": 16,
+    "version": 2,
+    "fields": [
+      {
+        "path": [],
+        "key": "ItemID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "DamageMin",
+        "offset": 2,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "DamageMax",
+        "offset": 4,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "RangeMin",
+        "offset": 6,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "RangeMax",
+        "offset": 8,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Speed",
+        "offset": 10,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "WeaponType",
+        "offset": 12,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "WeaponMaterial",
+        "offset": 14,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "ItemWarStats",
+    "groupKey": 0
+  },
+  "2017": {
+    "group": "ItemConditions",
+    "rowTag": "ItemCondition",
+    "size": 6,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "ItemID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Count",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [
+          0
+        ],
+        "key": "ID",
+        "offset": 3,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [
+          0
+        ],
+        "key": "Specialisation",
+        "offset": 4,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [
+          0
+        ],
+        "key": "Level",
+        "offset": 5,
+        "width": 1,
+        "kind": "number"
+      }
+    ],
+    "name": "ItemConditions",
+    "groupKey": 2,
+    "childTag": "Ability"
+  },
+  "2014": {
+    "group": "ItemSpells",
+    "rowTag": "ItemSpell",
+    "size": 5,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "ItemID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Count",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "SpellID",
+        "offset": 3,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "ItemSpells",
+    "groupKey": 0
+  },
+  "2012": {
+    "group": "ItemGfx2Ds",
+    "rowTag": "ItemGfx2D",
+    "size": 69,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "ItemID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Count",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "MeshName",
+        "offset": 3,
+        "width": 64,
+        "kind": "string"
+      },
+      {
+        "path": [],
+        "key": "DisplayMode",
+        "offset": 67,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "UseAlphaMesh",
+        "offset": 68,
+        "width": 1,
+        "kind": "number"
+      }
+    ],
+    "name": "ItemGfx2D",
+    "groupKey": 0
+  },
+  "2018": {
+    "group": "ItemSpellReferences",
+    "rowTag": "ItemSpellReference",
+    "size": 4,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "ItemID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "SpellID",
+        "offset": 2,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "ItemSpellReference",
+    "groupKey": 0
+  },
+  "2016": {
+    "group": "Strings",
+    "rowTag": "String",
+    "size": 566,
+    "version": 3,
+    "fields": [
+      {
+        "path": [],
+        "key": "ID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Language",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Dialog",
+        "offset": 3,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Tag",
+        "offset": 4,
+        "width": 50,
+        "kind": "string"
+      },
+      {
+        "path": [],
+        "key": "String",
+        "offset": 54,
+        "width": 512,
+        "kind": "string"
+      }
+    ],
+    "name": "Strings",
+    "groupKey": 0
+  },
+  "2022": {
+    "group": "RaceValues",
+    "rowTag": "RaceValue",
+    "size": 27,
+    "version": 7,
+    "fields": [
+      {
+        "path": [],
+        "key": "CreoID",
+        "offset": 0,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "DayVisRange",
+        "offset": 1,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "NightVisRange",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "HearRange",
+        "offset": 3,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "AggressionRange",
+        "offset": 4,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Morale",
+        "offset": 5,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "AggressionAdaptation",
+        "offset": 6,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "StringID",
+        "offset": 7,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Flags",
+        "offset": 9,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Faction",
+        "offset": 10,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "SensitivityVSBlunt",
+        "offset": 12,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "SensitivityVSSlash",
+        "offset": 13,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "AIFlags",
+        "offset": 14,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "GroupSizeMin",
+        "offset": 16,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "GroupSizeMax",
+        "offset": 17,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "GroupChance",
+        "offset": 18,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "GroupFormationType",
+        "offset": 19,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Flee",
+        "offset": 20,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "RetreatOnDamage",
+        "offset": 22,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "RetreatFollow",
+        "offset": 24,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "FightSpeed",
+        "offset": 26,
+        "width": 1,
+        "kind": "number"
+      }
+    ],
+    "name": "Racevalues",
+    "groupKey": 0
+  },
+  "2023": {
+    "group": "FactionsAggros",
+    "rowTag": "FactionsAggro",
+    "size": 3,
+    "version": 2,
+    "fields": [
+      {
+        "path": [],
+        "key": "FactionSource",
+        "offset": 0,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "FactionTarget",
+        "offset": 1,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "AggressionValue",
+        "offset": 2,
+        "width": 1,
+        "kind": "number",
+        "signed": true
+      }
+    ],
+    "name": "FactionsAggro",
+    "groupKey": 0
+  },
+  "2024": {
+    "group": "Units",
+    "rowTag": "Unit",
+    "size": 64,
+    "version": 8,
+    "fields": [
+      {
+        "path": [],
+        "key": "UnitID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "StringID",
+        "offset": 2,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "CreoID",
+        "offset": 4,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "XP",
+        "offset": 6,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "XPThreshold",
+        "offset": 10,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "CoinDropAverage",
+        "offset": 12,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "CoinDropRandom",
+        "offset": 16,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Type",
+        "offset": 18,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "MeatAmount",
+        "offset": 19,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ACBase",
+        "offset": 21,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Description",
+        "offset": 23,
+        "width": 40,
+        "kind": "string"
+      },
+      {
+        "path": [],
+        "key": "Flags",
+        "offset": 63,
+        "width": 1,
+        "kind": "number"
+      }
+    ],
+    "name": "Units",
+    "groupKey": 0
+  },
+  "2025": {
+    "group": "UnitEquipment",
+    "rowTag": "UnitEquipmentSlot",
+    "size": 5,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "UnitID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "SlotType",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ItemID",
+        "offset": 3,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "UnitEquipment",
+    "groupKey": 2
+  },
+  "2026": {
+    "group": "UnitSpells",
+    "rowTag": "UnitSpell",
+    "size": 5,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "UnitID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Count",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "SpellID",
+        "offset": 3,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "UnitSpells",
+    "groupKey": 2
+  },
+  "2028": {
+    "group": "UnitMaterials",
+    "rowTag": "UnitMaterial",
+    "size": 4,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "UnitID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Good",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Count",
+        "offset": 3,
+        "width": 1,
+        "kind": "number"
+      }
+    ],
+    "name": "UnitMaterials",
+    "groupKey": 2
+  },
+  "2040": {
+    "group": "UnitLoots",
+    "rowTag": "UnitLoot",
+    "size": 11,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "UnitID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Count",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ItemID1",
+        "offset": 3,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Chance1",
+        "offset": 5,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ItemID2",
+        "offset": 6,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Chance2",
+        "offset": 8,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ItemID3",
+        "offset": 9,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "UnitLoot",
+    "groupKey": 2
+  },
+  "2001": {
+    "group": "UnitDependencies",
+    "rowTag": "UnitDependency",
+    "size": 5,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "UnitID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Count",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "BuildingID",
+        "offset": 3,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "UnitDependencies",
+    "groupKey": 2
+  },
+  "2029": {
+    "group": "BuildingBases",
+    "rowTag": "BuildingBase",
+    "size": 23,
+    "version": 9,
+    "fields": [
+      {
+        "path": [],
+        "key": "BuildingID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "RaceID",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "WorkerPlaces",
+        "offset": 3,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "MaxWorkers",
+        "offset": 4,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "LifePoints",
+        "offset": 5,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "StringID",
+        "offset": 7,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "CenterOfRotationX",
+        "offset": 9,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "CenterOfRotationY",
+        "offset": 11,
+        "width": 2,
+        "kind": "number",
+        "signed": true
+      },
+      {
+        "path": [],
+        "key": "OutlineCount",
+        "offset": 13,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "SpecialWalkJobDuration",
+        "offset": 14,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "DependentBuildingID",
+        "offset": 16,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "AngleOffset",
+        "offset": 18,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "UIExtTTId",
+        "offset": 20,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Flags",
+        "offset": 22,
+        "width": 1,
+        "kind": "number"
+      }
+    ],
+    "name": "BuildingBase",
+    "groupKey": 0
+  },
+  "2031": {
+    "group": "BuildingBuildUpPiles",
+    "rowTag": "BuildingBuildUpPile",
+    "size": 5,
+    "version": 2,
+    "fields": [
+      {
+        "path": [],
+        "key": "BuildingID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "GoodID",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Amount",
+        "offset": 3,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "BuildingBuildUpPile",
+    "groupKey": 2
+  },
+  "2039": {
+    "group": "AbilityStringIds",
+    "rowTag": "AbilityStringId",
+    "size": 4,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "Ability",
+        "offset": 0,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Specialisation",
+        "offset": 1,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "StringID",
+        "offset": 2,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "AbilityStringIds",
+    "groupKey": 0
+  },
+  "2062": {
+    "group": "AbilityConditions",
+    "rowTag": "AbilityCondition",
+    "size": 9,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "Ability",
+        "offset": 0,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Level",
+        "offset": 1,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Strength",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Stamina",
+        "offset": 3,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Agility",
+        "offset": 4,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Dexterity",
+        "offset": 5,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Charisma",
+        "offset": 6,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Intelligence",
+        "offset": 7,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Wisdom",
+        "offset": 8,
+        "width": 1,
+        "kind": "number"
+      }
+    ],
+    "name": "AbilityConditions",
+    "groupKey": 0
+  },
+  "2041": {
+    "group": "Merchants",
+    "rowTag": "Merchant",
+    "size": 4,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "MerchantID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "UnitID",
+        "offset": 2,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "Merchants",
+    "groupKey": 0
+  },
+  "2042": {
+    "group": "MerchantItems",
+    "rowTag": "MerchantItem",
+    "size": 6,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "MerchantID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ItemID",
+        "offset": 2,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Count",
+        "offset": 4,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "MerchantItems",
+    "groupKey": 2
+  },
+  "2047": {
+    "group": "MerchantModifiers",
+    "rowTag": "MerchantModifier",
+    "size": 5,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "MerchantID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ItemCategory",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "PriceModifier",
+        "offset": 3,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "MerchantModifiers",
+    "groupKey": 2
+  },
+  "2044": {
+    "group": "Goods",
+    "rowTag": "Good",
+    "size": 3,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "ID",
+        "offset": 0,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "StringID",
+        "offset": 1,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "Goods",
+    "groupKey": 0
+  },
+  "2048": {
+    "group": "XPTable",
+    "rowTag": "XP",
+    "size": 15,
+    "version": 3,
+    "fields": [
+      {
+        "path": [],
+        "key": "Level",
+        "offset": 0,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "HealthFactor",
+        "offset": 1,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ManaFactor",
+        "offset": 3,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "XP",
+        "offset": 5,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "BaseStatMax",
+        "offset": 9,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "AbilityMax",
+        "offset": 10,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "WeaponFactor",
+        "offset": 11,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ArmorFactor",
+        "offset": 13,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "XPTable",
+    "groupKey": 0
+  },
+  "2050": {
+    "group": "Objects",
+    "rowTag": "Object",
+    "size": 54,
+    "version": 6,
+    "fields": [
+      {
+        "path": [],
+        "key": "ObjectID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "StringID",
+        "offset": 2,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Flags",
+        "offset": 4,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "FlattenMode",
+        "offset": 5,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "OutlineCount",
+        "offset": 6,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Group",
+        "offset": 7,
+        "width": 41,
+        "kind": "string"
+      },
+      {
+        "path": [],
+        "key": "ResourceAmount",
+        "offset": 48,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Height",
+        "offset": 50,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Width",
+        "offset": 52,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "Objects",
+    "groupKey": 0
+  },
+  "2065": {
+    "group": "ObjectLoots",
+    "rowTag": "ObjectLoot",
+    "size": 11,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "ObjectID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Count",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ItemID1",
+        "offset": 3,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Chance1",
+        "offset": 5,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ItemID2",
+        "offset": 6,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Chance2",
+        "offset": 8,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ItemID3",
+        "offset": 9,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "ObjectLoot",
+    "groupKey": 2
+  },
+  "2051": {
+    "group": "NPCs",
+    "rowTag": "NPC",
+    "size": 6,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "ID",
+        "offset": 0,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "StringID",
+        "offset": 4,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "NPCs",
+    "groupKey": 0
+  },
+  "2052": {
+    "group": "Platforms",
+    "rowTag": "Platform",
+    "size": 71,
+    "version": 2,
+    "fields": [
+      {
+        "path": [],
+        "key": "PlatformID",
+        "offset": 0,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Type",
+        "offset": 4,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Filename",
+        "offset": 5,
+        "width": 64,
+        "kind": "string"
+      },
+      {
+        "path": [],
+        "key": "StringID",
+        "offset": 69,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "Platforms",
+    "groupKey": 0
+  },
+  "2053": {
+    "group": "Portals",
+    "rowTag": "Portal",
+    "size": 13,
+    "version": 3,
+    "fields": [
+      {
+        "path": [],
+        "key": "PortalID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "PlatformID",
+        "offset": 2,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "TargetX",
+        "offset": 6,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "TargetY",
+        "offset": 8,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Flags",
+        "offset": 10,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "StringID",
+        "offset": 11,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "Portals",
+    "groupKey": 0
+  },
+  "2055": {
+    "group": "Effects",
+    "rowTag": "Effect",
+    "size": 3,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "Effect",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Flags",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      }
+    ],
+    "name": "Effects",
+    "groupKey": 0
+  },
+  "2058": {
+    "group": "Localisations",
+    "rowTag": "Localisation",
+    "size": 4,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "ID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "StringID",
+        "offset": 2,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "UILocalisation",
+    "groupKey": 0
+  },
+  "2059": {
+    "group": "ExtToolTips",
+    "rowTag": "ExtToolTip",
+    "size": 6,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "ID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "HeaderStringId",
+        "offset": 2,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "TextStringId",
+        "offset": 4,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "UIExtToolTips",
+    "groupKey": 0
+  },
+  "2061": {
+    "group": "Quests",
+    "rowTag": "Quest",
+    "size": 17,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "QuestID",
+        "offset": 0,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ParentQuestID",
+        "offset": 4,
+        "width": 4,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "bMainQuestFlag",
+        "offset": 8,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "TitleStringID",
+        "offset": 9,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "DetailStringID",
+        "offset": 11,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "SortOrder",
+        "offset": 13,
+        "width": 4,
+        "kind": "number",
+        "signed": true
+      }
+    ],
+    "name": "Quests",
+    "groupKey": 0
+  },
+  "2063": {
+    "group": "WeaponTypes",
+    "rowTag": "WeaponType",
+    "size": 5,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "ID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "StringID",
+        "offset": 2,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Sharpness",
+        "offset": 4,
+        "width": 1,
+        "kind": "number"
+      }
+    ],
+    "name": "WeaponTypes",
+    "groupKey": 0
+  },
+  "2064": {
+    "group": "WeaponMaterials",
+    "rowTag": "WeaponMaterial",
+    "size": 4,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "ID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "StringID",
+        "offset": 2,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "WeaponMaterials",
+    "groupKey": 0
+  },
+  "2032": {
+    "group": "TextureParams",
+    "rowTag": "TextureParam",
+    "size": 4,
+    "version": 2,
+    "fields": [
+      {
+        "path": [],
+        "key": "ID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "BlockValue",
+        "offset": 2,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "CultivationFlags",
+        "offset": 3,
+        "width": 1,
+        "kind": "number"
+      }
+    ],
+    "name": "TextureParams",
+    "groupKey": 0
+  },
+  "2049": {
+    "group": "Heads",
+    "rowTag": "Head",
+    "size": 2,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "ID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      }
+    ],
+    "name": "Heads",
+    "groupKey": 0
+  },
+  "2036": {
+    "group": "Upgrades",
+    "rowTag": "Upgrade",
+    "size": 90,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "UpgradeID",
+        "offset": 0,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "BuildingID",
+        "offset": 2,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "StringID",
+        "offset": 4,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "UIExtTTId",
+        "offset": 6,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ResWood",
+        "offset": 8,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ResStone",
+        "offset": 10,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ResIron",
+        "offset": 12,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ResLenya",
+        "offset": 14,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ResAria",
+        "offset": 16,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ResMithril",
+        "offset": 18,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "ResFood",
+        "offset": 20,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "MeshName",
+        "offset": 22,
+        "width": 64,
+        "kind": "string"
+      },
+      {
+        "path": [],
+        "key": "ProductionTime",
+        "offset": 86,
+        "width": 4,
+        "kind": "number"
+      }
+    ],
+    "name": "Upgrades",
+    "groupKey": 0
+  },
+  "2072": {
+    "group": "ItemSets",
+    "rowTag": "ItemSet",
+    "size": 4,
+    "version": 1,
+    "fields": [
+      {
+        "path": [],
+        "key": "SetID",
+        "offset": 0,
+        "width": 1,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "StringID",
+        "offset": 1,
+        "width": 2,
+        "kind": "number"
+      },
+      {
+        "path": [],
+        "key": "Effect",
+        "offset": 3,
+        "width": 1,
+        "kind": "number"
+      }
+    ],
+    "name": "ItemSets",
+    "groupKey": 0
+  },
+  "2030": {
+    "group": "BuildingOutlines",
+    "rowTag": "BuildingOutline",
+    "size": 0,
+    "version": 2,
+    "fields": [],
+    "name": "BuildingOutlines",
+    "groupKey": 2
+  },
+  "2057": {
+    "group": "ObjectOutlines",
+    "rowTag": "ObjectOutline",
+    "size": 0,
+    "version": 2,
+    "fields": [],
+    "name": "ObjectOutlines",
+    "groupKey": 2
+  }
+}
