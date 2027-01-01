@@ -1,6 +1,3 @@
-# SpellForce-Linux-Tools
-Native Linux modding utilities for SpellForce 1.61.
-
 # SpellForce Linux Tools
 
 ![Platform](https://img.shields.io/badge/Platform-Linux-blue)
