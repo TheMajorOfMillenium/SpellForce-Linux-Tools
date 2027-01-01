@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=SpellForce PAK Tool
+Comment=Browse, pack, and extract SpellForce archives
+Exec=spellforce-pak-tool %f
+Icon=spellforce-pak-tool
+Terminal=false
+Categories=Utility;Archiving;
+MimeType=application/zip;application/x-7z-compressed;application/x-rar;application/x-tar;application/x-iso9660-image;

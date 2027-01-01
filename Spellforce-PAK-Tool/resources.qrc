@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="/icons">
+    <file alias="spellforce-pak-tool.png">assets/spellforce-pak-tool.png</file>
+  </qresource>
+</RCC>
